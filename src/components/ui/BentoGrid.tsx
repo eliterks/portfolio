@@ -65,7 +65,7 @@ export const BentoGridItem = ({
   };
 
   const handleResumeView = () => {
-    window.open('https://drive.google.com/file/d/1hgWjBQbradtsk2klvC78XnpJiM3AbcCm/view?usp=sharing', '_blank');
+    window.open('https://drive.google.com/file/d/13O03BQmmp8vRbh_0OO7FEfIBrnquqT-N/view?usp=sharing', '_blank');
   };
 
   return (
